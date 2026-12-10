@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.NineArtCloud/whaleseek",
+  "title": "寻鲸 WhaleSeek",
+  "description": "AI 全球获客引擎：用一句「你卖什么」找到正在采购的海外买家，输出意向分、信号原句与联系人。Remote MCP server，需 Bearer API Key。",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/NineArtCloud/primordis",
+    "source": "github"
+  },
+  "websiteUrl": "https://whale.nexacoreddp.com/whaleseek/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://whale.nexacoreddp.com/mcp"
+    }
+  ]
+}

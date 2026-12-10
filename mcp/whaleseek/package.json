@@ -1,0 +1,59 @@
+{
+  "name": "@jiuyiyun/whaleseek-mcp",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "寻鲸 WhaleSeek · 一句话找到全球买家的 AI 获客 MCP 服务端",
+  "bin": {
+    "whaleseek-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "tsc -p tsconfig.json --watch --preserveWatchOutput",
+    "start": "node dist/index.js",
+    "smoke": "node test/smoke.mjs",
+    "cloud": "node server/index.js",
+    "cloud:dev": "node --watch server/index.js",
+    "smoke:cloud": "node server/test/cloud-smoke.mjs",
+    "release": "node scripts/package-release.mjs",
+    "admin": "node server/admin.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "b2b",
+    "lead-generation",
+    "sales",
+    "whaleseek"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "qrcode": "^1.5.4",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.2"
+  },
+  "mcpName": "io.github.NineArtCloud/whaleseek",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/NineArtCloud/primordis.git",
+    "directory": "mcp/whaleseek"
+  },
+  "homepage": "https://whale.nexacoreddp.com/whaleseek/",
+  "bugs": {
+    "url": "https://github.com/NineArtCloud/primordis/issues"
+  },
+  "author": "九艺云科技（湖北）有限公司"
+}
