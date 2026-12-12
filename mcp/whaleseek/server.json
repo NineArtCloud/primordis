@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.NineArtCloud/whaleseek",
   "title": "寻鲸 WhaleSeek",
-  "description": "AI 全球获客引擎：用一句「你卖什么」找到正在采购的海外买家，输出意向分、信号原句与联系人。Remote MCP server，需 Bearer API Key。",
-  "version": "0.1.0",
+  "description": "AI 全球获客引擎：用一句「你卖什么」从公开网页识别采购信号（招标/融资/扩招/扩产/系统替换），输出意向分、信号原句与联系人。Remote MCP server，需 Bearer API Key。企业名录库尚未接入。",
+  "version": "0.1.1",
   "repository": {
     "url": "https://github.com/NineArtCloud/primordis",
     "source": "github"

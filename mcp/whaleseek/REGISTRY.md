@@ -1,5 +1,10 @@
 # 寻鲸 MCP 上线 Runbook（NineArtCloud/primordis）
 
+> **状态：已发布 ✅**（2026-12-10）
+> Registry：`io.github.NineArtCloud/whaleseek` v0.1.0，status = active
+> 仓库：https://github.com/NineArtCloud/primordis （commit 82d4e5c）
+> 端点：`https://whale.nexacoreddp.com/mcp`（Streamable HTTP，Bearer Key）
+
 > 仓库已就绪：`https://github.com/NineArtCloud/primordis`（公开）
 > 本目录：`mcp/whaleseek/` —— 寻鲸的 MCP 接入层
 > 决策：**remote 形态**，不发布 npm/PyPI 包

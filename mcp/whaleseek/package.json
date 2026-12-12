@@ -1,6 +1,6 @@
 {
   "name": "@jiuyiyun/whaleseek-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": false,
   "type": "module",
   "description": "寻鲸 WhaleSeek · 一句话找到全球买家的 AI 获客 MCP 服务端",
